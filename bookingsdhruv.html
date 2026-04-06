@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bookings</title>
+
+<link rel="stylesheet" href="common.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- AOS -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR (NO ANIMATION HERE) -->
+<div class="sidebar">
+    <h2>🚗 Smart Parking</h2>
+
+    <a href="#" class="active"><i class="fa fa-home"></i> Dashboard</a>
+    <a href="#"><i class="fa fa-search"></i> Find Parking</a>
+    <a href="#"><i class="fa fa-list"></i> My Listings</a>
+    <a href="#"><i class="fa fa-calendar"></i> Bookings</a>
+    <a href="#"><i class="fa fa-chart-line"></i> Earnings</a>
+    <a href="#"><i class="fa fa-house"></i> Home</a>
+    <a href="#"><i class="fa fa-sign-out-alt"></i> Logout</a>
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+    <div class="topbar" data-aos="fade-down">
+        <h2>Bookings</h2>
+    </div>
+
+    <!-- HERO -->
+    <div class="page-hero" data-aos="zoom-in">
+        <div>
+            <h2>Booking Management</h2>
+            <p>Track all your reservations easily</p>
+        </div>
+        <img src="https://cdn-icons-png.flaticon.com/512/2921/2921222.png">
+    </div>
+
+    <!-- TABLE -->
+    <div class="card" data-aos="fade-up">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>User</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Rahul</td>
+                    <td>20 May</td>
+                    <td>10 AM</td>
+                    <td><span class="badge success">Confirmed</span></td>
+                </tr>
+
+                <tr>
+                    <td>Aman</td>
+                    <td>21 May</td>
+                    <td>2 PM</td>
+                    <td><span class="badge pending">Pending</span></td>
+                </tr>
+
+                <tr>
+                    <td>Simran</td>
+                    <td>22 May</td>
+                    <td>5 PM</td>
+                    <td><span class="badge success">Confirmed</span></td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+</div>
+
+<!-- AOS SCRIPT -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({
+    duration: 800,
+    once: true
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smart Parking System - Login</title>
+<link rel="stylesheet" href="style4.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+.login-section{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-container{
+    display:flex;
+    width:1000px;
+    max-width:95%;
+    border-radius:20px;
+    overflow:hidden;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(15px);
+    box-shadow:0 15px 40px rgba(0,0,0,0.6);
+}
+
+.left{
+    flex:1;
+    padding:50px;
+    background:rgba(255,255,255,0.05);
+}
+.left h1{
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.left span{
+    color:#00eaff;
+}
+
+.left p{
+    color:#ccc;
+    margin:20px 0;
+    line-height:1.6;
+}
+
+.left ul{
+    margin-top:15px;
+}
+
+.left li{
+    margin:10px 0;
+    color:#a9c6cc;
+}
+.right{
+    flex:1;
+    padding:50px;
+    background:rgba(0,0,0,0.5);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+.right h2{
+    margin-bottom:20px;
+}
+.right input{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:10px;
+    background:rgba(255,255,255,0.1);
+    color:white;
+}
+.right input::placeholder{
+    color:#bbb;
+}
+.right button{
+    padding:14px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(45deg,#00eaff,#00ffa6);
+    cursor:pointer;
+}
+.right button:hover{
+    transform:scale(1.05);
+}
+
+.right p{
+    margin-top:15px;
+    font-size:14px;
+}
+
+.right a{
+    color:#00eaff;
+    text-decoration:none;
+}
+
+@media(max-width:768px){
+    .login-container{
+        flex-direction:column;
+    }
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<i class="fa-solid fa-square-parking"></i> SmartParking
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Login</a>
+<a href="#">Register</a>
+</nav>
+</header>
+
+<section class="login-section">
+
+<div class="login-container">
+
+<div class="left">
+<h1>Welcome to <span>Smart Parking</span></h1>
+
+<p>
+Login to access your parking dashboard,
+book spaces, track reservations,
+and manage payments easily.
+</p>
+
+<ul>
+<li>✔ Real-time parking slots</li>
+<li>✔ Secure payments</li>
+<li>✔ Smart city parking</li>
+</ul>
+</div>
+
+<div class="right">
+<h2>Login to Your Account</h2>
+
+<input type="email" placeholder="Email Address">
+<input type="password" placeholder="Password">
+
+<button>Login</button>
+
+<p>Don't have an account? <a href="#">Register</a></p>
+</div>
+
+</div>
+
+</section>
+
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-box">
+<h2><i class="fa-solid fa-square-parking"></i> SmartParking</h2>
+<p>Find, reserve and manage parking easily.</p>
+</div>
+
+<div class="footer-box">
+<h3>Links</h3>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+</div>
+
+<div class="footer-box">
+<h3>Newsletter</h3>
+<input type="email" placeholder="Your Email">
+<button>Subscribe</button>
+</div>
+
+<div class="footer-box">
+<h3>Contact</h3>
+<p>India</p>
+<p>support@smartparking.com</p>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<p>© 2026 Smart Parking System</p>
+</div>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smart Parking System</title>
+
+<link rel="stylesheet" href="style4.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column; /* important */
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+.card{
+    display:flex;      
+    width: 800px;;     
+    border-radius:20px;
+    overflow:hidden;
+    backdrop-filter:blur(12px);
+    background:rgba(255,255,255,0.08);
+    box-shadow:0 10px 40px rgba(0,0,0,0.4);
+
+    margin:40px auto;
+}
+
+/* LEFT */
+.left{
+    flex:1;
+    padding:25px;
+    color:white;
+}
+
+/* RIGHT */
+.right{
+    flex:1;
+    padding:25px;
+    background:rgba(255,255,255,0.05);
+    color:white;
+}
+
+/* INPUT */
+.input-box{
+    position:relative;
+    margin-bottom:20px;
+}
+
+.input-box input,
+.input-box textarea{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:none;
+    background:rgba(255,255,255,0.1);
+    color:white;
+    outline:none;
+}
+
+/* BUTTON */
+button{
+    width:100%;
+    padding:12px;
+    border-radius:25px;
+    border:none;
+    background:linear-gradient(90deg,#00f5c4,#00d9f5);
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* MESSAGE */
+.msg{
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+/* FAQ */
+.faq{
+    margin-top:20px;
+}
+
+.faq h3{
+    cursor:pointer;
+    margin-top:10px;
+    font-size:16px;
+}
+
+.faq p{
+    display:none;
+    font-size:14px;
+    color:#ccc;
+    margin-bottom:5px;
+}
+
+/* ✅ FOOTER FIX */
+.footer{
+    margin-top:auto; /* pushes footer to bottom */
+    width:100%;
+    padding:50px 8%;
+    color:white;
+}
+
+/* ALIGNMENT FIX */
+.footer-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:40px;
+    max-width:1200px;
+    margin:auto; /* center */
+}
+
+.footer-box{
+    flex:1;
+    min-width:220px;
+}
+
+.footer-box h2{
+    color:#00eaff;
+    margin-bottom:10px;
+}
+
+.footer-box h3{
+    margin-bottom:15px;
+}
+
+.footer-box a{
+    display:block;
+    color:#ccc;
+    margin:8px 0;
+    text-decoration:none;
+}
+
+.footer-box a:hover{
+    color:#00eaff;
+}
+
+.footer-box input{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:20px;
+    margin:10px 0;
+}
+
+.footer-box button{
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    background:linear-gradient(45deg,#00eaff,#00ffa6);
+}
+
+/* BOTTOM */
+.footer-bottom{
+    text-align:center;
+    margin-top:40px;
+    padding-top:15px;
+    border-top:1px solid rgba(255,255,255,0.1);
+    color:#aaa;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<i class="fa-solid fa-square-parking"></i> SmartParking
+</div>
+
+<nav>
+<a href="parkinggggg.html">Home</a>
+<a href="allaboutusdhruv.html">About</a>
+<a href="servicesdhruv.html">Services</a>
+<a href="feedbackdhruv.html">Feedback</a>
+<a href="logindhruv.html" class="login">Login</a>
+</nav>
+
+</header>
+
+<div class="card">
+
+    <div class="left">
+        <h1>Need Help? 🤝</h1><br>
+        <p>We’re here to support you anytime.</p><br>
+
+        <ul>
+            <li>✔ 24/7 Support</li>
+            <li style="margin-top: 10px;">✔ Quick response</li>
+            <li style="margin-top: 10px;">✔ Issue resolution</li>
+        </ul>
+    </div>
+
+    <div class="right">
+        <h2>Help & Support</h2>
+
+        <p class="msg" id="msg"></p>
+
+        <form onsubmit="return submitSupport()">
+
+            <div class="input-box">
+                <input type="text" id="title" required>
+                <label>Headline</label>
+            </div>
+
+            <div class="input-box">
+                <textarea id="message" rows="4" required></textarea>
+                <label>Message</label>
+            </div>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <!-- <div class="faq">
+            <h3 onclick="toggleFaq(this)">How to book parking?</h3>
+            <p>Select slot from dashboard and confirm booking.</p>
+
+            <h3 onclick="toggleFaq(this)">Payment failed?</h3>
+            <p>Retry payment or contact support.</p>
+
+            <h3 onclick="toggleFaq(this)">Cancel booking?</h3>
+            <p>Go to bookings and click cancel.</p>
+        </div> -->
+
+    </div>
+
+</div>
+
+<script>
+function submitSupport(){
+    let title = document.getElementById("title").value;
+    let message = document.getElementById("message").value;
+    let msg = document.getElementById("msg");
+
+    if(title === "" || message === ""){
+        msg.innerText = "Please fill all fields!";
+        msg.style.color = "red";
+        return false;
+    }
+
+    msg.innerText = "Support request submitted!";
+    msg.style.color = "lightgreen";
+    return false;
+}
+
+function toggleFaq(el){
+    let p = el.nextElementSibling;
+    p.style.display = p.style.display === "block" ? "none" : "block";
+}
+</script>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+<div class="footer-container">
+
+    <div class="footer-box">
+        <h2><i class="fa-solid fa-square-parking"></i> SmartParking</h2>
+        <p>Smart Parking System helps users find, reserve and manage parking spaces efficiently.</p>
+    </div>
+
+    <div class="footer-box">
+        <h3>Useful Links</h3>
+        <a href="parkinggggg.html">Home</a>
+        <a href="allaboutusdhruv.html">About</a>
+        <a href="servicesdhruv.html">Services</a>
+        <a href="feedbackdhruv.html">Feedback</a>
+    </div>
+
+    <div class="footer-box">
+        <h3>Newsletter</h3>
+        <input type="email" placeholder="Your Email Address">
+        <button>Subscribe Now</button>
+    </div>
+
+    <div class="footer-box">
+        <h3>Contact</h3>
+        <p>India</p>
+        <p>support@smartparking.com</p>
+        <p>+91 98765 43210</p>
+    </div>
+
+</div>
+
+<div class="footer-bottom">
+    <p>© 2026 Smart Parking System | MCA Final Project</p>
+</div>
+
+</footer>
+
+</body>
+</html>

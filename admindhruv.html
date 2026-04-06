@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Panel</title>
+
+<link rel="stylesheet" href="common.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+<h2>⚙️ Admin Panel</h2>
+
+<a href="dashboard.html"><i class="fa fa-home"></i> Dashboard</a>
+<a href="search.html"><i class="fa fa-search"></i> Find Parking</a>
+<a href="listings.html"><i class="fa fa-list"></i> Listings</a>
+<a href="booking.html"><i class="fa fa-calendar"></i> Bookings</a>
+<a href="earnings.html"><i class="fa fa-chart-line"></i> Earnings</a>
+<a class="active"><i class="fa fa-user-shield"></i> Admin</a>
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+<!-- TOPBAR -->
+<div class="topbar">
+<h2>Admin Dashboard</h2>
+<button onclick="location.href='../index.html'">Logout</button>
+</div>
+
+<!-- HERO -->
+<div class="page-hero">
+<div>
+<h2>System Control Panel ⚙️</h2>
+<p>Manage users, parking spaces and system activity</p>
+</div>
+<img src="https://cdn-icons-png.flaticon.com/512/3062/3062634.png">
+</div>
+
+<!-- STATS -->
+<div class="grid">
+
+<div class="stat-card">
+<i class="fa fa-users"></i>
+<h3>120</h3>
+<p>Total Users</p>
+</div>
+
+<div class="stat-card">
+<i class="fa fa-car"></i>
+<h3>75</h3>
+<p>Total Parking Spaces</p>
+</div>
+
+<div class="stat-card">
+<i class="fa fa-calendar-check"></i>
+<h3>230</h3>
+<p>Total Bookings</p>
+</div>
+
+<div class="stat-card">
+<i class="fa fa-money-bill"></i>
+<h3>₹15,000</h3>
+<p>Total Revenue</p>
+</div>
+
+</div>
+
+<!-- USER MANAGEMENT -->
+<div class="card">
+
+<h3><i class="fa fa-users"></i> Manage Users</h3>
+
+<table>
+
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+
+<tr>
+<td>Rahul</td>
+<td>rahul@gmail.com</td>
+<td><span class="badge success">Active</span></td>
+<td>
+<button>Block</button>
+</td>
+</tr>
+
+<tr>
+<td>Neha</td>
+<td>neha@gmail.com</td>
+<td><span class="badge pending">Inactive</span></td>
+<td>
+<button>Activate</button>
+</td>
+</tr>
+
+</table>
+
+</div>
+
+<!-- PARKING APPROVAL -->
+<div class="card">
+
+<h3><i class="fa fa-check-circle"></i> Parking Approval</h3>
+
+<table>
+
+<tr>
+<th>Parking Name</th>
+<th>Location</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+
+<tr>
+<td>Mall Parking</td>
+<td>Amritsar</td>
+<td><span class="badge pending">Pending</span></td>
+<td>
+<button>Approve</button>
+<button>Reject</button>
+</td>
+</tr>
+
+<tr>
+<td>Office Parking</td>
+<td>City Center</td>
+<td><span class="badge success">Approved</span></td>
+<td>
+<button>Remove</button>
+</td>
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>

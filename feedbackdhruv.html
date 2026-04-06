@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Review</title>
+<link rel="stylesheet" href="style4.css">
+
+<style>
+/*
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    background:#0f2f35;
+    color:#e6f1f3;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:#0b262b;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+    color:#00d1c7;
+}
+
+.logo i{
+    margin-right:6px;
+}
+
+nav a{
+    margin-left:25px;
+    text-decoration:none;
+    color:#cfe7ea;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00d1c7;
+}
+
+.login{
+    background:#00d1c7;
+    color:#000;
+    padding:8px 18px;
+    border-radius:20px;
+    font-weight:600;
+}
+*/
+.card{
+    display:flex;
+    width:750px;
+    border-radius:18px;
+    overflow:hidden;
+    background:#123a40;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    margin:50px auto;
+}
+
+.left{
+    flex:1;
+    padding:40px;
+}
+
+.left h1{
+    margin-bottom:15px;
+    color:#00d1c7;
+}
+
+.left p{
+    color:#a9c6cc;
+}
+
+.left ul{
+    margin-top:20px;
+    line-height:1.8;
+    color:#a9c6cc;
+}
+
+.right{
+    flex:1;
+    padding:40px;
+    background:#0f2f35;
+}
+
+.input-box{
+    position:relative;
+    margin-bottom:20px;
+}
+
+.input-box input,
+.input-box textarea{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:none;
+    background:#123a40;
+    color:white;
+    outline:none;
+}
+
+.input-box label{
+    position:absolute;
+    left:12px;
+    top:12px;
+    color:#7fa3aa;
+    transition:0.3s;
+}
+
+.input-box input:focus + label,
+.input-box input:valid + label,
+.input-box textarea:focus + label,
+.input-box textarea:valid + label{
+    top:-8px;
+    font-size:12px;
+    color:#00d1c7;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border-radius:25px;
+    border:none;
+    background:#00d1c7;
+    color:#000;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#count{
+    font-size:12px;
+    color:#7fa3aa;
+    margin-bottom:10px;
+}
+
+.msg{
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+/*
+.footer{
+    margin-top:auto;
+    width:100%;
+    padding:50px 8%;
+    background:#0b262b;
+}
+
+.footer-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:40px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.footer-box{
+    flex:1;
+    min-width:220px;
+}
+
+.footer-box h2{
+    color:#00d1c7;
+    margin-bottom:10px;
+}
+
+.footer-box h3{
+    margin-bottom:15px;
+}
+
+.footer-box p,
+.footer-box a{
+    color:#a9c6cc;
+    margin:6px 0;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.footer-box a:hover{
+    color:#00d1c7;
+}
+
+.footer-box input{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:6px;
+    margin-top:8px;
+}
+
+.footer-box button{
+    margin-top:8px;
+    padding:10px;
+    background:#00d1c7;
+    color:#000;
+    border:none;
+    border-radius:6px;
+}
+
+/* FOOTER BOTTOM */
+.footer-bottom{
+    text-align:center;
+    margin-top:30px;
+    padding-top:15px;
+    border-top:1px solid rgba(255,255,255,0.1);
+    color:#7fa3aa;
+} */
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .card{
+        flex-direction:column;
+        width:90%;
+    }
+}
+</style>
+
+</head>
+
+<body>
+  
+
+<header>
+
+<div class="logo">
+<i class="fa-solid fa-square-parking"></i> SmartParking
+</div>
+
+<nav>
+<a href="parkinggggg.html">Home</a>
+<a href="allaboutusdhruv.html">About</a>
+<a href="servicesdhruv.html">Services</a>
+<a href="feedbackdhruv.html">Feedback</a>
+<a href="logindhruv.html" class="login">Login</a>
+</nav>
+
+</header>
+
+    
+
+<div class="card">
+
+    <!-- LEFT -->
+    <div class="left">
+        <h1>Share Your Review ⭐</h1>
+        <p>Your feedback helps us improve better services.</p>
+
+        <ul>
+            <li>✔ Improve quality</li>
+            <li>✔ Better experience</li>
+            <li>✔ Faster service</li>
+        </ul>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+        <h2>Write Review</h2>
+
+        <p class="msg" id="msg"></p>
+
+        <form onsubmit="return submitReview()">
+
+            <div class="input-box">
+                <input type="text" id="title" required>
+                <label>Title</label>
+            </div>
+
+            <div class="input-box">
+                <textarea id="message" required></textarea>
+                <label>Message</label>
+            </div>
+
+            <div id="count">0/200</div>
+
+            <button type="submit">Submit</button>
+
+        </form>
+    </div>
+
+</div>
+
+<script>
+// CHARACTER COUNT
+const msgBox = document.getElementById("message");
+const count = document.getElementById("count");
+
+msgBox.addEventListener("input", () => {
+    count.innerText = msgBox.value.length + "/200";
+});
+
+// STAR RATING
+let stars = document.querySelectorAll("#stars span");
+stars.forEach((star, index) => {
+    star.onclick = () => {
+        stars.forEach((s, i) => {
+            s.textContent = i <= index ? "★" : "☆";
+        });
+    };
+});
+
+// FORM VALIDATION
+function submitReview(){
+    let title = document.getElementById("title").value;
+    let message = document.getElementById("message").value;
+    let msg = document.getElementById("msg");
+
+    if(title === "" || message === ""){
+        msg.innerText = "Please fill all fields!";
+        msg.style.color = "red";
+        return false;
+    }
+
+    msg.innerText = "Review Submitted Successfully!";
+    msg.style.color = "lightgreen";
+
+    return false;
+}
+</script>
+<!-- FOOTER START -->
+<footer class="footer">
+
+<div class="footer-container">
+
+    <div class="footer-box">
+        <h2><i class="fa-solid fa-square-parking"></i> SmartParking</h2>
+        <p>
+            Smart Parking System helps users find, reserve and manage parking spaces efficiently.
+        </p>
+    </div>
+
+    <div class="footer-box">
+        <h3>Useful Links</h3>
+        <a href="parkinggggg.html">Home</a>
+        <a href="allaboutusdhruv.html">About</a>
+        <a href="servicesdhruv.html">Services</a>
+        <a href="feedbackdhruv.html">Feedback</a>
+    </div>
+
+    <div class="footer-box">
+        <h3>Newsletter</h3>
+        <input type="email" placeholder="Your Email Address">
+        <button>Subscribe Now</button>
+    </div>
+
+    <div class="footer-box">
+        <h3>Contact</h3>
+        <p><i class="fa-solid fa-location-dot"></i> India</p>
+        <p><i class="fa-solid fa-envelope"></i> support@smartparking.com</p>
+        <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+    </div>
+
+</div>
+
+<div class="footer-bottom">
+    <p>© 2026 Smart Parking System | MCA Final Project</p>
+</div>
+
+</footer>
+<!-- FOOTER END -->
+
+
+</body>
+</html>

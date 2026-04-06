@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services - Smart Parking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+ *{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#0f2f35;
+  color:#e6f1f3;
+  line-height:1.6;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+position:sticky;
+top:0;
+z-index:1000;
+
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(12px);
+border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+}
+
+.logo i{
+color:#00eaff;
+margin-right:6px;
+}
+
+nav a{
+margin-left:30px;
+text-decoration:none;
+color:white;
+position:relative;
+}
+
+nav a::after{
+content:"";
+position:absolute;
+width:0%;
+height:2px;
+bottom:-5px;
+left:0;
+background:#00eaff;
+transition:.3s;
+}
+
+nav a:hover::after{
+width:100%;
+}
+
+.login{
+background:linear-gradient(45deg,#00eaff,#00ffa6);
+padding:8px 20px;
+border-radius:20px;
+color:black;
+}
+
+.hero{
+  text-align:center;
+  padding:60px 20px 30px;
+  background:#0f2f35;
+}
+
+.hero h1{
+  font-size:36px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  color:#a9c6cc;
+  max-width:700px;
+  margin:auto;
+}
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.7)),
+url("https://images.unsplash.com/photo-1503376780353-7e6692767b70") center/cover;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+.hero button{
+padding:14px 40px;
+border:none;
+border-radius:30px;
+background:linear-gradient(45deg,#00eaff,#00ffa6);
+cursor:pointer;
+transition:.4s;
+}
+
+.hero button:hover{
+transform:scale(1.08);
+}
+
+.hero-stats{
+  width:85%;
+  margin:20px auto;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+}
+
+.stat{
+  background:#123a40;
+  border-radius:12px;
+  padding:18px;
+  text-align:center;
+  transition:0.3s;
+}
+
+.stat:hover{
+  transform:translateY(-5px);
+}
+
+.stat h3{
+  color:#00d1c7;
+  font-size:22px;
+}
+
+
+.section-box{
+  width:85%;
+  margin:25px auto;
+  background:#123a40;
+  border-radius:16px;
+  padding:28px;
+}
+
+.section-box h2{
+  text-align:center;
+  margin-bottom:8px;
+  font-size:26px;
+}
+
+.section-subtext{
+  text-align:center;
+  color:#a9c6cc;
+  margin-bottom:20px;
+  font-size:14px;
+}
+
+/* CARDS */
+.services,
+.pricing{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+}
+
+.card,
+.price-card,
+.info-card,
+.step,
+.faq-item{
+  background:#0f2f35;
+  border-radius:12px;
+  padding:18px;
+  transition:0.3s;
+}
+
+.card:hover,
+.price-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+.icon{
+  font-size:26px;
+  margin-bottom:8px;
+  color:#00d1c7;
+}
+
+.card h3{
+  font-size:18px;
+  margin-bottom:6px;
+}
+
+.card p{
+  font-size:14px;
+  color:#a9c6cc;
+}
+
+.card small{
+  font-size:12px;
+  color:#7fa3aa;
+}
+
+/* STEPS */
+.steps{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:16px;
+  text-align:center;
+}
+
+/* BENEFITS */
+.benefits{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:16px;
+}
+
+.benefits div{
+  background:#0f2f35;
+  padding:14px;
+  border-radius:10px;
+}
+
+/* TWO COLUMN */
+.two-column{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+}
+
+.info-card p,
+.info-card ul{
+  font-size:14px;
+  color:#a9c6cc;
+}
+
+.info-card ul{
+  padding-left:16px;
+}
+
+/* PRICING */
+.price{
+  font-size:24px;
+  color:#00d1c7;
+  font-weight:700;
+}
+
+/* FAQ */
+.faq{
+  display:grid;
+  gap:12px;
+}
+
+.footer{
+    background: linear-gradient(135deg, #141e30, #243b55);
+    padding:70px 10% 20px;
+    color:#eee;
+    position:relative;
+    overflow:hidden;
+}
+
+.footer::before{
+    content:"";
+    position:absolute;
+    width:300px;
+    height:300px;
+    background:#00eaff;
+    filter:blur(120px);
+    top:-100px;
+    left:-100px;
+    opacity:0.3;
+}
+
+.footer{
+    margin-top:auto;
+    width:100%;
+    padding:50px 8%;
+    color:white;
+}
+
+.footer-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:40px;
+    max-width:1200px;
+    margin:auto; 
+}
+
+.footer-box{
+    flex:1;
+    min-width:220px;
+}
+
+.footer-box h2{
+    color:#00eaff;
+    margin-bottom:10px;
+}
+
+.footer-box h3{
+    margin-bottom:15px;
+}
+
+.footer-box a{
+    display:block;
+    color:#ccc;
+    margin:8px 0;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.footer-box a:hover{
+    color:#00eaff;
+    transform:translateX(5px);
+}
+
+.footer-box input{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:20px;
+    margin:10px 0;
+    outline:none;
+}
+
+.footer-box button{
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    background:linear-gradient(45deg,#00eaff,#00ffa6);
+    cursor:pointer;
+}
+
+.footer-bottom{
+    text-align:center;
+    margin-top:40px;
+    padding-top:15px;
+    border-top:1px solid rgba(255,255,255,0.1);
+    color:#aaa;
+}
+
+/* RESPONSIVE */
+@media(max-width:992px){
+  .services,
+  .pricing,
+  .hero-stats,
+  .steps{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .two-column{
+    grid-template-columns:1fr;
+  }
+
+  .footer-container{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:600px){
+  .services,
+  .pricing,
+  .hero-stats,
+  .steps,
+  .benefits,
+  .footer-container{
+    grid-template-columns:1fr;
+  }
+
+  header{
+    flex-direction:column;
+    gap:10px;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">SmartParking</div>
+
+    <nav>
+      <a href="parkinggggg.html">Home</a>
+      <a href="allaboutusdhruv.html">About</a>
+      <a href="servicesdhruv.html">Services</a>
+      <a href="feedbackdhruv.html">Feedback</a>
+      <a href="logindhruv.html" class="login">Login</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <center><h1>Our Smart Services</h1>
+    <p style="text-align: justify;">
+      Advanced digital solutions to simplify, manage, and optimize parking systems for users,
+      parking owners, businesses, and smart city environments.
+    </p></center>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat">
+      <h3>24/7</h3>
+      <p>Parking access and monitoring support</p>
+    </div>
+    <div class="stat">
+      <h3>100%</h3>
+      <p>Digital booking and payment convenience</p>
+    </div>
+    <div class="stat">
+      <h3>Real-Time</h3>
+      <p>Slot updates and live availability tracking</p>
+    </div>
+    <div class="stat">
+      <h3>Secure</h3>
+      <p>Protected payments and user data handling</p>
+    </div>
+  </div>
+
+  <div class="section-box">
+    <h2>Our Core Services</h2>
+    <p class="section-subtext">
+      Our parking platform offers a complete set of services that make the parking process faster,
+      easier, and more reliable for both users and administrators.
+    </p>
+
+    <div class="services">
+      <div class="card">
+        <div class="icon">🚗</div>
+        <h3>Real-Time Slot Tracking</h3>
+        <p>Monitor parking availability instantly using dynamic updates and live tracking systems.</p>
+        <small>Best for quick space availability and reducing search time.</small>
+      </div>
+
+      <div class="card">
+        <div class="icon">📱</div>
+        <h3>Online Reservation System</h3>
+        <p>Book parking slots in advance through a user-friendly and responsive interface.</p>
+        <small>Improves convenience by allowing users to reserve before arriving.</small>
+      </div>
+
+      <div class="card">
+        <div class="icon">💳</div>
+        <h3>Digital Payment Gateway</h3>
+        <p>Secure and seamless transactions with multiple payment options integrated.</p>
+        <small>Supports easy cashless payment and faster exit flow.</small>
+      </div>
+
+      <div class="card">
+        <div class="icon">🔔</div>
+        <h3>Automated Notifications</h3>
+        <p>Receive instant alerts for booking confirmations, expiry, and availability updates.</p>
+        <small>Keeps users informed at every stage of the booking journey.</small>
+      </div>
+
+      <div class="card">
+        <div class="icon">📊</div>
+        <h3>Smart Analytics Dashboard</h3>
+        <p>Analyze parking usage patterns and optimize space utilization effectively.</p>
+        <small>Useful for admins to track occupancy, peak hours, and system usage.</small>
+      </div>
+
+      <div class="card">
+        <div class="icon">🔐</div>
+        <h3>Security & Data Protection</h3>
+        <p>Advanced encryption ensures user data safety and system reliability.</p>
+        <small>Builds trust with secure login, payment, and booking information.</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-box">
+    <h2>Service Workflow</h2>
+    <p class="section-subtext">
+      The process is designed to be simple and efficient so users can book and use parking spaces
+      without confusion or delay.
+    </p>
+
+    <div class="steps">
+      <div class="step">
+        <h3>🔍 Search</h3>
+        <p>Locate nearby parking spaces using real-time data and availability information.</p>
+      </div>
+
+      <div class="step">
+        <h3>📅 Reserve</h3>
+        <p>Select and reserve a parking slot based on time, location, and preference.</p>
+      </div>
+
+      <div class="step">
+        <h3>🚗 Park</h3>
+        <p>Reach the location and park your vehicle with a confirmed booking.</p>
+      </div>
+
+      <div class="step">
+        <h3>💳 Pay & Exit</h3>
+        <p>Complete payment digitally and exit smoothly with a hassle-free process.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-box">
+    <h2>Service Categories</h2>
+    <p class="section-subtext">
+      Our services are suitable for different environments and parking needs.
+    </p>
+
+    <div class="benefits">
+      <div>✔ Residential Parking Solutions</div>
+      <div>✔ Commercial Parking Management</div>
+      <div>✔ Event-Based Parking Services</div>
+      <div>✔ Smart City Integration</div>
+    </div>
+  </div>
+
+  <div class="section-box">
+    <h2>Who Can Use These Services</h2>
+    <div class="two-column">
+      <div class="info-card">
+        <h3>For Users</h3>
+        <p>Drivers can quickly find parking, reserve slots in advance, and make digital payments without waiting.</p>
+        <ul>
+          <li>Easy search and booking experience</li>
+          <li>Faster parking access</li>
+          <li>Live slot visibility</li>
+          <li>Cashless payment options</li>
+        </ul>
+      </div>
+
+      <div class="info-card">
+        <h3>For Parking Owners & Admins</h3>
+        <p>Parking operators can manage spaces, track earnings, and improve utilization through analytics and automation.</p>
+        <ul>
+          <li>Booking management dashboard</li>
+          <li>Revenue and earnings tracking</li>
+          <li>Usage analysis and reporting</li>
+          <li>Improved operational efficiency</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-box">
+    <h2>Key Advantages</h2>
+    <div class="two-column">
+      <div class="info-card">
+        <h3>Operational Benefits</h3>
+        <p>SmartParking helps reduce manual work and improves the overall management of parking resources.</p>
+        <ul>
+          <li>Reduced congestion in busy areas</li>
+          <li>Better use of available parking slots</li>
+          <li>Less time spent searching for space</li>
+          <li>Accurate records of bookings and payments</li>
+        </ul>
+      </div>
+
+      <div class="info-card">
+        <h3>User Experience Benefits</h3>
+        <p>The platform focuses on ease of use, reliability, and convenience for all users.</p>
+        <ul>
+          <li>Simple and responsive interface</li>
+          <li>Instant confirmation and alerts</li>
+          <li>Safer and more secure transactions</li>
+          <li>Better convenience for daily travel</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-box">
+    <h2>Service Plans</h2>
+    <p class="section-subtext">
+      These sample plans can be shown if you want to present service options on the website.
+    </p>
+
+    <div class="pricing">
+      <div class="price-card">
+        <h3>Basic</h3>
+        <div class="price">Free</div>
+        <p>Search nearby parking spaces, view availability, and access standard booking features.</p>
+      </div>
+
+      <div class="price-card">
+        <h3>Standard</h3>
+        <div class="price">₹199</div>
+        <p>Includes reservation support, notifications, and digital payment features for regular users.</p>
+      </div>
+
+      <div class="price-card">
+        <h3>Premium</h3>
+        <div class="price">₹499</div>
+        <p>Includes detailed analytics, earnings reports, and advanced management tools for admins.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-box">
+    <h2>Why Our Services Stand Out</h2>
+    <p class="standout-text">
+      Our services are designed to reduce traffic congestion, save fuel, improve
+      user convenience, and contribute to environmental sustainability.
+      By automating parking operations, we provide a seamless and efficient experience.
+      SmartParking combines technology, usability, and security to create a complete parking solution.
+    </p>
+  </div>
+
+  <div class="section-box">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq">
+      <div class="faq-item">
+        <h3>Can users book parking in advance?</h3>
+        <p>Yes, users can reserve available parking slots before arriving at the location.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Does the system support online payments?</h3>
+        <p>Yes, digital payment options are integrated for secure and smooth transactions.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Can admins view earnings and booking reports?</h3>
+        <p>Yes, the analytics dashboard helps admins monitor bookings, occupancy, and earnings.</p>
+      </div>
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-box">
+        <h2>SmartParking</h2>
+        <p>Smart Parking System helps users find, reserve and manage parking spaces efficiently.</p>
+      </div>
+
+      <div class="footer-box">
+        <h3>Useful Links</h3>
+        <a href="parkinggggg.html">Home</a>
+        <a href="allaboutusdhruv.html">About</a>
+        <a href="servicesdhruv.html">Services</a>
+        <a href="feedbackdhruv.html">Feedback</a>
+      </div>
+
+      <div class="footer-box">
+        <h3>Newsletter</h3>
+        <input type="email" placeholder="Your Email Address">
+        <button>Subscribe Now</button>
+      </div>
+
+      <div class="footer-box">
+        <h3>Contact</h3>
+        <p>India</p>
+        <p>support@smartparking.com</p>
+        <p>+91 98765 43210</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Smart Parking System |</p>
+    </div>
+  </footer>
+
+</body>
+</html>

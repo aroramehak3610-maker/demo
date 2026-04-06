@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smart Parking System</title>
+
+<link rel="stylesheet" href="style4.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+</head>
+
+
+<style> 
+/* *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f2f35;
+    color:#e6f1f3;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    background:#0b262b;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+.logo{
+    font-size:22px;
+    font-weight:700;
+    color:#00d1c7;
+}
+
+nav a{
+    text-decoration:none;
+    color:#cfe7ea;
+    margin:0 12px;
+    font-size:15px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00d1c7;
+}
+
+.login{
+    background:#00d1c7;
+    color:#000;
+    padding:6px 14px;
+    border-radius:20px;
+    font-weight:600;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:48px;
+    background:linear-gradient(90deg,#00d1c7,#00f5c4);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.hero p{
+    color:#a9c6cc;
+}
+*/
+.glass{
+    background:#123a40;
+    border-radius:18px;
+    padding:40px;
+    margin:40px auto;
+    width:85%;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    transition:0.3s;
+}
+
+.glass:hover{
+    transform:translateY(-5px);
+}
+
+.row{
+    display:flex;
+    gap:30px;
+    align-items:center;
+}
+
+.col{
+    flex:1;
+}
+
+img{
+    width:100%;
+    border-radius:12px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.feature{
+    padding:20px;
+    border-radius:12px;
+    background:#0f2f35;
+    text-align:center;
+    transition:0.3s;
+}
+
+.feature:hover{
+    transform:translateY(-5px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.4);
+}
+
+.team{
+    display:flex;
+    justify-content:space-around;
+    text-align:center;
+}
+
+.team img{
+    width:120px;
+    border-radius:50%;
+    margin-bottom:10px;
+    border:3px solid #00d1c7;
+}
+/*
+.footer{
+  margin-top:40px;
+  background:#0b262b;
+  padding:40px 8% 20px;
+}
+
+.footer-container{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:25px;
+}
+
+.footer-box h2{
+  font-size:22px;
+  color:#00d1c7;
+}
+
+.footer-box h3{
+  font-size:18px;
+  margin-bottom:8px;
+}
+
+.footer-box p,
+.footer-box a{
+  font-size:14px;
+  color:#a9c6cc;
+  margin:6px 0;
+}
+
+.footer-box input{
+  width:100%;
+  padding:10px;
+  border:none;
+  border-radius:6px;
+  margin-top:8px;
+}
+
+.footer-box button{
+  margin-top:8px;
+  padding:10px;
+  background:#00d1c7;
+  color:#000;
+  border:none;
+  border-radius:6px;
+}
+
+.footer-bottom{
+  text-align:center;
+  margin-top:25px;
+  font-size:13px;
+  color:#7fa3aa;
+}
+*/
+@media(max-width:992px){
+  .services,
+  .pricing,
+  .hero-stats,
+  .steps{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .two-column{
+    grid-template-columns:1fr;
+  }
+
+  .footer-container{
+    grid-template-columns:repeat(2,1fr);
+  }
+} 
+*/
+@media(max-width:768px){
+    .row{
+        flex-direction:column;
+    }
+
+    .features{
+        grid-template-columns:1fr;
+    }
+
+    .team{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .footer-container{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<i class="fa-solid fa-square-parking"></i> SmartParking
+</div>
+
+<nav>
+<a href="parkinggggg.html">Home</a>
+<a href="allaboutusdhruv.html">About</a>
+<a href="servicesdhruv.html">Services</a>
+<a href="feedbackdhruv.html">Feedback</a>
+<a href="logindhruv.html" class="login">Login</a>
+</nav>
+
+</header>
+
+
+<!-- HERO -->
+<div class="hero">
+    <center><h1>Smart Parking System 🚗</h1>
+    <p style="margin-top:50px ;">Making parking smarter, faster, and hassle-free</p></center>
+</div>
+
+<!-- ABOUT -->
+<div class="glass">
+    <div class="row">
+        <div class="col">
+            <h2>About Our System</h2>
+            <p>
+                Smart Parking System helps users find and book parking spaces easily.
+                It reduces time, traffic congestion, and improves efficiency.
+            </p>
+        </div>
+        <div class="col">
+            <img src="https://images.unsplash.com/photo-1506521781263-d8422e82f27a">
+        </div>
+    </div>
+</div>
+
+<!-- CHALLENGE + SOLUTION -->
+<div class="glass">
+    <div class="row">
+        <div class="col">
+            <h2>Challenges in Traditional Parking</h2>
+            <p>
+                Conventional parking systems rely heavily on manual processes and lack 
+                real-time information, leading to long search times, increased traffic congestion, 
+                and unnecessary fuel consumption.
+            </p>
+        </div>
+        <div class="col">
+            <h2>Our Smart Approach</h2>
+            <p>
+                Our system digitizes the entire parking process by providing real-time 
+                updates, automated booking, and efficient management. This improves 
+                convenience and supports smart city development.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- IMAGE SECTION -->
+<div class="glass">
+    <div class="row">
+        <div class="col">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+        </div>
+        <div class="col">
+            <h2>Modern Parking Experience</h2>
+            <p>
+                With an intuitive interface and smart automation, users enjoy a smooth,
+                quick, and hassle-free parking experience.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- CORE FEATURES -->
+<div class="glass">
+    <h2 style="text-align:center;">Core Features</h2>
+    <div class="features">
+        <div class="feature">🚗 Real-Time Availability</div>
+        <div class="feature">📱 Online Booking</div>
+        <div class="feature">🔔 Notifications</div>
+        <div class="feature">💳 Secure Payments</div>
+        <div class="feature">📊 Smart Dashboard</div>
+        <div class="feature">🔐 Data Security</div>
+    </div>
+</div>
+
+<!-- ADVANCED FEATURES -->
+<div class="glass">
+    <h2 style="text-align:center;">Advanced Capabilities</h2>
+    <div class="features">
+        <div class="feature">📍 Location-Based Search</div>
+        <div class="feature">⏱ Time Slot Booking</div>
+        <div class="feature">📈 Usage Optimization</div>
+        <div class="feature">🚦 Traffic Reduction</div>
+       <div class="feature">📲 Cross-Platform Compatibility</div>
+        <div class="feature">⚙️ Scalable Design</div>
+    </div>
+</div>
+
+<!-- BENEFITS -->
+<div class="glass">
+    <h2>Benefits of Smart Parking</h2>
+    <p>
+        The system saves time, reduces fuel consumption, minimizes congestion,
+        and improves user satisfaction. It also supports environmental sustainability
+        by reducing unnecessary emissions.
+    </p>
+</div>
+
+<!-- TEAM
+<div class="glass">
+    <h2 style="text-align:center;">Our Team</h2>
+    <div class="team">
+        <div>
+            <img src="https://randomuser.me/api/portraits/men/1.jpg">
+            <p><b>Aman</b><br>Developer</p>
+        </div>
+        <div>
+            <img src="https://randomuser.me/api/portraits/women/2.jpg">
+            <p><b>Simran</b><br>Designer</p>
+        </div>
+        <div>
+            <img src="https://randomuser.me/api/portraits/men/3.jpg">
+            <p><b>Karan</b><br>Backend</p>
+        </div>
+    </div>
+</div> -->
+
+<!-- FOOTER START -->
+<footer class="footer">
+
+<div class="footer-container">
+
+    <div class="footer-box">
+        <h2><i class="fa-solid fa-square-parking"></i> SmartParking</h2>
+        <p>
+            Smart Parking System helps users find, reserve and manage parking spaces efficiently.
+        </p>
+    </div>
+
+    <div class="footer-box">
+        <h3>Useful Links</h3>
+        <a href="parkinggggg.html">Home</a>
+        <a href="allaboutusdhruv.html">About</a>
+        <a href="servicesdhruv.html">Services</a>
+        <a href="feedbackdhruv.html">Feedback</a>
+    </div>
+
+    <div class="footer-box">
+        <h3>Newsletter</h3>
+        <input type="email" placeholder="Your Email Address">
+        <button>Subscribe Now</button>
+    </div>
+
+    <div class="footer-box">
+        <h3>Contact</h3>
+        <p><i class="fa-solid fa-location-dot"></i> India</p>
+        <p><i class="fa-solid fa-envelope"></i> support@smartparking.com</p>
+        <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+    </div>
+
+</div>
+
+<div class="footer-bottom">
+    <p>© 2026 Smart Parking System | MCA Final Project</p>
+</div>
+
+</footer>
+<!-- FOOTER END -->
+
+
+</body>
+</html>

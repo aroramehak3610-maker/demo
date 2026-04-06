@@ -1,0 +1,168 @@
+<!-- ================= FOOTER START ================= -->
+<style>
+.footer{
+    background:#0a0a0a;
+    padding:60px 10% 20px;
+    color:#ccc;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:40px;
+}
+
+.footer-box{
+    flex:1;
+    min-width:220px;
+}
+
+/* LOGO */
+.footer-box h2{
+    color:#00eaff;
+    margin-bottom:10px;
+}
+
+.footer-box h2 i{
+    margin-right:8px;
+}
+
+/* HEADINGS */
+.footer-box h3{
+    color:white;
+    margin-bottom:15px;
+}
+
+/* LINKS */
+.footer-box a{
+    display:block;
+    text-decoration:none;
+    color:#ccc;
+    margin:6px 0;
+    transition:0.3s;
+}
+
+.footer-box a:hover{
+    color:#00eaff;
+    transform:translateX(5px);
+}
+
+/* TEXT */
+.footer-box p{
+    font-size:14px;
+    line-height:1.6;
+}
+
+/* NEWSLETTER */
+.footer-box input{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:6px;
+    margin-bottom:10px;
+}
+
+.footer-box button{
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    background:linear-gradient(45deg,#00eaff,#00ffa6);
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.footer-box button:hover{
+    transform:scale(1.05);
+}
+
+/* SOCIAL */
+.social-icons{
+    margin-top:15px;
+}
+
+.social-icons i{
+    margin-right:10px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.social-icons i:hover{
+    color:#00eaff;
+    transform:scale(1.2);
+}
+
+/* BOTTOM */
+.footer-bottom{
+    text-align:center;
+    margin-top:40px;
+    border-top:1px solid rgba(255,255,255,0.1);
+    padding-top:15px;
+    font-size:14px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .footer-container{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+</style>
+
+<footer class="footer">
+
+<div class="footer-container">
+
+    <!-- LOGO -->
+    <div class="footer-box">
+        <h2><i class="fa-solid fa-square-parking"></i> SmartParking</h2>
+        <p>
+            Smart Parking System helps users find, reserve and manage parking spaces 
+            efficiently using IoT technology.
+        </p>
+    </div>
+
+    <!-- LINKS -->
+    <div class="footer-box">
+        <h3>Useful Links</h3>
+        <a href="parkinggggg.html">Home</a>
+        <a href="allaboutusdhruv.html">About</a>
+        <a href="servicesdhruv.html">Services</a>
+        <a href="feedbackdhruv.html">Feedback</a>
+
+
+
+    </div>
+
+    <!-- NEWSLETTER -->
+    <div class="footer-box">
+        <h3>Newsletter</h3>
+        <input type="email" placeholder="Your Email Address">
+        <button>Subscribe Now</button>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-box">
+        <h3>Contact</h3>
+        <p><i class="fa-solid fa-location-dot"></i> Smart City, India</p>
+        <p><i class="fa-solid fa-envelope"></i> support@smartparking.com</p>
+        <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+
+        <div class="social-icons">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-linkedin-in"></i>
+        </div>
+    </div>
+
+</div>
+
+<div class="footer-bottom">
+    <p>© 2026 Smart Parking System | MCA Final Project</p>
+</div>
+
+</footer>
+<!-- ================= FOOTER END ================= -->
